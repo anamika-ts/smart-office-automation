@@ -1,44 +1,53 @@
-# Smart Office Automation System
+# 🏢 Smart Office Automation System
 
-## Overview
-An IoT-based Smart Office Automation System developed using ESP32 for real-time environmental monitoring and intelligent device control. The system monitors temperature, humidity, and occupancy, and automatically controls lighting and fan operation through a web-based dashboard.
+## 📌 Overview
+An IoT-based Smart Office Automation System developed using **ESP32** for real-time environmental monitoring and intelligent device control. The system monitors temperature, humidity, and room occupancy, allowing automatic and web-based control of lighting and fan operations via a custom embedded dashboard.
 
-## Features
-- Real-time temperature and humidity monitoring
-- Occupancy detection using ultrasonic sensor
-- Automatic lighting control
-- Intelligent fan control based on temperature
-- Wi-Fi enabled web dashboard
-- Remote monitoring through a web browser
+---
 
-## Hardware Used
-- ESP32
-- DHT11 Temperature & Humidity Sensor
-- HC-SR04 Ultrasonic Sensor
-- Servo Motor
-- LED
-- Breadboard & Jumper Wires
+## 🚀 Features
+* **Environmental Monitoring:** Real-time temperature and humidity tracking using the DHT11 sensor.
+* **Occupancy Detection:** Distance-based occupancy sensing via HC-SR04 Ultrasonic sensor.
+* **Smart Lighting Control:** Automatic and manual override for office lighting.
+* **Intelligent Fan Control:** Temperature-triggered and web-controlled fan operation using a servo motor.
+* **Embedded Web Dashboard:** Responsive, real-time web interface hosted directly on the ESP32.
+* **Remote Management:** Wireless status monitoring and control over HTTP via Wi-Fi.
 
-## Software Used
-- Arduino IDE
-- Embedded C++
-- ESP32 Web Server
+---
 
-## Communication
-- Wi-Fi
-- HTTP
+## 🛠️ Hardware Used
+* ESP32 Development Board
+* DHT11 Temperature & Humidity Sensor
+* HC-SR04 Ultrasonic Sensor
+* TowerPro MG90S Micro Servo Motor
+* Status LEDs
+* Breadboard & Jumper Wires
 
-## Applications
-- Smart Office
-- Smart Home
-- Energy Management
-- IoT Automation
+---
 
-## Future Improvements
-- Mobile application
-- MQTT integration
-- Cloud database
-- Voice assistant integration
+## 💻 Software & Protocols
+* **IDE:** Arduino IDE
+* **Programming Language:** Embedded C++
+* **Web Technology:** ESP32 Web Server (HTML5 / CSS3)
+* **Communication Protocols:** Wi-Fi, HTTP
 
-## Author
-Anamika T S
+---
+
+## 🎯 Applications
+* Smart Office Environments
+* Smart Home Automation
+* Building Energy Management Systems (BEMS)
+* Industrial IoT Monitoring
+
+---
+
+## 🔮 Future Improvements
+* [ ] Mobile application integration
+* [ ] MQTT protocol support for lower bandwidth messaging
+* [ ] Cloud database logging (Firebase / Thingspeak)
+* [ ] Voice assistant compatibility (Alexa / Google Assistant)
+
+---
+
+## 👩‍💻 Author
+**Anamika T S**
