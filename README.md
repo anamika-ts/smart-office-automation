@@ -51,3 +51,6 @@ An IoT-based Smart Office Automation System developed using **ESP32** for real-t
 
 ## 👩‍💻 Author
 **Anamika T S**
+## 📷 Project Screenshots & Circuit Setup
+<img width="1156" height="868" alt="smart automation _hardware" src="https://github.com/user-attachments/assets/300c88a5-f254-49a6-b220-eb51dc1faf6f" />
+<img width="1156" height="868" alt="smart automation_web dashboard" src="https://github.com/user-attachments/assets/afec007c-f693-4316-add4-d5e90b40dae2" />
